@@ -5,7 +5,7 @@ from datetime import datetime, timedelta
 today = datetime.now()
 week_ago = today - timedelta(days=7)
 
-# Format dates for API (YYYY-MM-DD)
+# Format  to dates for API (YYYY-MM-DD)
 start_date = week_ago.strftime("%Y-%m-%d")
 end_date = today.strftime("%Y-%m-%d")
 
@@ -15,3 +15,4 @@ url = f"https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&sta
 response = requests.get(url)
 data = response.json()
 print(data)
+print(response)
